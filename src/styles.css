@@ -1,3 +1,4 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
 @font-face {
   font-family: 'AvenirNextPro';
   src: url('./assets/fonts/AvenirNextPro-Regular.otf') format('opentype');
@@ -5,10 +6,13 @@
   font-style: normal;
 }
 
+
 :root {
   --red-custom: #d95e54;
   --blue-custom: #2a7a93;
   --bg-layout: #f9f5f1;
+  --bg-blue: #EEF4F6;
+
 }
 
 .bg-custom-red {
@@ -29,6 +33,10 @@
 
 .bg-layout {
   background-color: var(--bg-layout);
+}
+
+.bg-blue {
+  background-color: var(--bg-blue);
 }
 
 
