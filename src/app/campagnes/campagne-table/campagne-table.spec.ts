@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { CampagneRow } from './campagne-row';
+import { CampagneTable } from './campagne-table';
 
-describe('CampagneRow', () => {
-  let component: CampagneRow;
-  let fixture: ComponentFixture<CampagneRow>;
+describe('CampagneTable', () => {
+  let component: CampagneTable;
+  let fixture: ComponentFixture<CampagneTable>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [CampagneRow]
+      imports: [CampagneTable]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(CampagneRow);
+    fixture = TestBed.createComponent(CampagneTable);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

@@ -1,1 +1,21 @@
-<p>campagne-page works!</p>
+<div class="d-flex align-items-center mb-3">
+  <ul class="nav d-flex gap-2">
+    <li class="">
+      <a class="">Campagnes</a>
+    </li>
+    <li class="">
+      <a class="">Mots-clés</a>
+    </li>
+  </ul>
+
+  <button class="btn btn-danger bg-custom-red text-white ms-3">Nouvelle campagne</button>
+
+  <div class="ms-auto d-flex">
+    <select class="form-select me-2">
+      <option>Date de création, desc.</option>
+    </select>
+    <input type="search" class="form-control" placeholder="Rechercher...">
+  </div>
+</div>
+
+<app-campagne-table [campagnes]="campagnes"></app-campagne-table>

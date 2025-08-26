@@ -6,7 +6,7 @@
     "partages": { "total": 10, "attente": 5 },
     "clics": 11,
     "contacts": 55,
-    "avatar": "avatar1.jpg"
+    "avatar": "assets/avatar1.png"
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "partages": { "total": 9, "attente": 4 },
     "clics": 1123,
     "contacts": 37,
-    "avatar": "avatar2.jpg"
+    "avatar": "assets/avatar2.png"
   },
   {
     "id": 3,
@@ -23,8 +23,7 @@
     "tags": ["Digital", "Webinar", "Limber"],
     "partages": { "total": 6, "attente": 5 },
     "clics": 12,
-    "contacts": 35,
-    "avatar": "avatar3.jpg"
+    "contacts": 35
   },
   {
     "id": 4,
@@ -32,8 +31,7 @@
     "tags": ["Digital", "Webinar", "Limber"],
     "partages": { "total": 4, "attente": 5 },
     "clics": 15,
-    "contacts": 34,
-    "avatar": "avatar4.jpg"
+    "contacts": 34
   },
   {
     "id": 5,
@@ -42,7 +40,7 @@
     "partages": { "total": 1, "attente": 6 },
     "clics": 21,
     "contacts": 55,
-    "avatar": "avatar5.jpg"
+    "avatar": "assets/avatar3.png"
   },
   {
     "id": 6,
@@ -50,8 +48,7 @@
     "tags": ["Social", "Marketing"],
     "partages": { "total": 8, "attente": 2 },
     "clics": 150,
-    "contacts": 60,
-    "avatar": "avatar6.jpg"
+    "contacts": 60
   },
   {
     "id": 7,
@@ -60,7 +57,7 @@
     "partages": { "total": 12, "attente": 3 },
     "clics": 320,
     "contacts": 72,
-    "avatar": "avatar7.jpg"
+    "avatar": "assets/avatar2.png"
   },
   {
     "id": 8,
@@ -68,8 +65,7 @@
     "tags": ["Produit", "Digital"],
     "partages": { "total": 15, "attente": 4 },
     "clics": 450,
-    "contacts": 120,
-    "avatar": "avatar8.jpg"
+    "contacts": 120
   },
   {
     "id": 9,
@@ -78,7 +74,7 @@
     "partages": { "total": 5, "attente": 1 },
     "clics": 85,
     "contacts": 40,
-    "avatar": "avatar9.jpg"
+    "avatar": "assets/avatar1.png"
   },
   {
     "id": 10,
@@ -86,8 +82,7 @@
     "tags": ["Emailing", "Digital"],
     "partages": { "total": 7, "attente": 2 },
     "clics": 210,
-    "contacts": 95,
-    "avatar": "avatar10.jpg"
+    "contacts": 95
   },
   {
     "id": 11,
@@ -96,7 +91,7 @@
     "partages": { "total": 3, "attente": 1 },
     "clics": 33,
     "contacts": 15,
-    "avatar": "avatar11.jpg"
+    "avatar": "assets/avatar3.png"
   },
   {
     "id": 12,
@@ -104,8 +99,7 @@
     "tags": ["Webinar", "Formation"],
     "partages": { "total": 6, "attente": 2 },
     "clics": 98,
-    "contacts": 42,
-    "avatar": "avatar12.jpg"
+    "contacts": 42
   },
   {
     "id": 13,
@@ -114,7 +108,7 @@
     "partages": { "total": 20, "attente": 5 },
     "clics": 540,
     "contacts": 200,
-    "avatar": "avatar13.jpg"
+    "avatar": "assets/avatar2.png"
   },
   {
     "id": 14,
@@ -123,7 +117,7 @@
     "partages": { "total": 9, "attente": 3 },
     "clics": 125,
     "contacts": 50,
-    "avatar": "avatar14.jpg"
+    "avatar": "assets/avatar1.png"
   },
   {
     "id": 15,
@@ -131,8 +125,7 @@
     "tags": ["Webinar", "Formation", "Digital"],
     "partages": { "total": 11, "attente": 4 },
     "clics": 300,
-    "contacts": 110,
-    "avatar": "avatar15.jpg"
+    "contacts": 110
   },
   {
     "id": 16,
@@ -140,8 +133,7 @@
     "tags": ["Emailing", "B2B"],
     "partages": { "total": 8, "attente": 2 },
     "clics": 220,
-    "contacts": 90,
-    "avatar": "avatar16.jpg"
+    "contacts": 90
   },
   {
     "id": 17,
@@ -149,8 +141,7 @@
     "tags": ["Limber", "Webinar"],
     "partages": { "total": 10, "attente": 5 },
     "clics": 130,
-    "contacts": 60,
-    "avatar": "avatar17.jpg"
+    "contacts": 60
   },
   {
     "id": 18,
@@ -159,7 +150,7 @@
     "partages": { "total": 4, "attente": 2 },
     "clics": 75,
     "contacts": 28,
-    "avatar": "avatar18.jpg"
+    "avatar": "assets/avatar3.png"
   },
   {
     "id": 19,
@@ -168,7 +159,7 @@
     "partages": { "total": 13, "attente": 6 },
     "clics": 410,
     "contacts": 155,
-    "avatar": "avatar19.jpg"
+    "avatar": "assets/avatar1.png"
   },
   {
     "id": 20,
@@ -177,6 +168,6 @@
     "partages": { "total": 7, "attente": 2 },
     "clics": 95,
     "contacts": 45,
-    "avatar": "avatar20.jpg"
+    "avatar": "assets/avatar2.png"
   }
 ]

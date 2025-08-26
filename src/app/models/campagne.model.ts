@@ -5,5 +5,5 @@ export interface Campagne {
   partages: { total: number; attente: number };
   clics: number;
   contacts: number;
-  avatar: string;
+  avatar?: string;
 }
