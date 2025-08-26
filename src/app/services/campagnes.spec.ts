@@ -1,13 +1,13 @@
 import { TestBed } from '@angular/core/testing';
 
-import { Campagnes } from './campagnes';
+import { CampagnesService } from './campagnes.service';
 
 describe('Campagnes', () => {
-  let service: Campagnes;
+  let service: CampagnesService;
 
   beforeEach(() => {
     TestBed.configureTestingModule({});
-    service = TestBed.inject(Campagnes);
+    service = TestBed.inject(CampagnesService);
   });
 
   it('should be created', () => {
