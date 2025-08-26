@@ -1,1 +1,37 @@
-/* You can add global styles to this file, and also import other style files */
+@font-face {
+  font-family: 'AvenirNextPro';
+  src: url('./assets/fonts/AvenirNextPro-Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --red-custom: #d95e54;
+  --blue-custom: #2a7a93;
+  --bg-layout: #f9f5f1;
+}
+
+.bg-custom-red {
+  background-color: var(--red-custom);
+}
+
+.text-custom-red {
+  color: var(--red-custom);
+}
+
+.bg-custom-blue {
+  background-color: var(--blue-custom);
+}
+
+.text-custom-blue {
+  color: var(--blue-custom);
+}
+
+.bg-layout {
+  background-color: var(--bg-layout);
+}
+
+
+body {
+  font-family: 'AvenirNextPro', sans-serif;
+}
