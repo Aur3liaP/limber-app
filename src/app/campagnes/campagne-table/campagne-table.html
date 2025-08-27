@@ -1,63 +1,118 @@
-<table class="table align-middle rounded-3">
-  <thead>
-    <tr>
-      <th class="py-3">Nom</th>
-      <th class="py-3"></th>
-      <th class="py-3">Partages</th>
-      <th class="py-3">Clics</th>
-      <th class="py-3">Contacts</th>
-      <th class="py-3"></th>
-    </tr>
-  </thead>
-  <tbody>
-    @for (campagne of campagnes(); track campagne.id) {
+<div class="bg-white rounded-3 shadow-sm overflow-hidden">
+  <table class="table table-hover align-middle mb-0">
+    <thead class="bg-light">
       <tr>
-        <td  class="py-3">
-          <div class="fw-bold">{{ campagne.nom }}</div>
-          <div class="d-flex gap-1 mt-1">
-            @for (tag of campagne.tags; track tag) {
-              <span class="badge bg-custom-red p-2">{{ tag }}</span>
-            }
-          </div>
-        </td>
-        <td>
-            @if (campagne.avatar) {
-              <img [src]="campagne.avatar" class="rounded-circle" width="50" height="50" />
-            }
-        </td>
-        <td>
-          <div class="d-flex align-items-center gap-2">
-              <div class="fw-bold">{{ campagne.partages.total }}</div>
-              <small class="text-muted">({{ campagne.partages.attente }} en attente)</small>
-          </div>
-        </td>
-        <td>{{ campagne.clics }}</td>
-        <td>{{ campagne.contacts }}</td>
-        <td class="text-end">
-          <button class="btn btn-light btn-sm bg-custom-blue text-white me-1 rounded-3">
-            <i class="bi bi-share-fill"></i>
-          </button>
-          <button class="btn btn-light btn-sm bg-custom-blue text-white me-1 rounded-3">
-            <i class="bi bi-pencil-fill"></i>
-          </button>
-          <button class="btn btn-light btn-sm bg-custom-blue text-white rounded-3">
-            <i class="bi bi-gear-fill"></i>
-          </button>
-        </td>
+        <th scope="col" class="fw-semibold text-muted text-uppercase small py-4 ps-4">Nom</th>
+        <th scope="col" class="fw-semibold text-muted text-uppercase small py-4 text-center" ></th>
+        <th scope="col" class="fw-semibold text-muted text-uppercase small py-4 text-center" style="width: 120px;">Partages</th>
+        <th scope="col" class="fw-semibold text-muted text-uppercase small py-4 text-center" style="width: 150px;">Clics</th>
+        <th scope="col" class="fw-semibold text-muted text-uppercase small py-4 text-center" style="width: 150px;">Contacts</th>
+        <th scope="col" class="fw-semibold text-muted text-uppercase small py-4 text-end pe-4" style="width: 150px;"></th>
       </tr>
-    }
-  </tbody>
+    </thead>
+    <tbody>
+      @for (campagne of campagnes(); track campagne.id; let i = $index) {
+        <tr class="border-bottom border-light" style="--i: {{ i }}">
+        <!-- Colonne titre & tags -->
+          <td class="py-4 ps-4">
+            <div class="fw-bold mb-2 fs-6">{{ campagne.nom }}</div>
+            <div class="d-flex gap-2">
+              @for (tag of campagne.tags; track tag) {
+                <span class="badge bg-custom-red text-white rounded-pill px-3 py-1 small fw-semibold">{{ tag }}</span>
+              }
+            </div>
+          </td>
+          
+          <!-- Colonne avatar -->
+          <td class="text-center py-4">
+            @if (campagne.avatar) {
+              <img [src]="campagne.avatar" 
+                   class="rounded-circle" 
+                   width="40" 
+                   height="40" 
+                   style="object-fit: cover;"
+                   [alt]="'Avatar de ' + campagne.nom" />
+            }
+          </td>
+          
+          <!-- Colonne Partages -->
+          <td class="text-center py-4">
+            <div class="fw-bold mb-1 fs-5">{{ campagne.partages.total }}</div>
+            <small class="text-muted">({{ campagne.partages.attente }} en attente)</small>
+          </td>
+          
+          <!-- Colonne clics -->
+          <td class="text-center py-4">
+            <div class="fw-bold fs-5">{{ campagne.clics }}</div>
+          </td>
+          
+          <!-- Colonne Contacts -->
+          <td class="text-center py-4">
+            <div class="fw-bold fs-5">{{ campagne.contacts }}</div>
+          </td>
+          
+          <!-- Colonne boutons actions -->
+          <td class="text-end py-4 pe-4">
+            <div class="d-flex justify-content-end gap-2">
+              <button class="btn bg-custom-blue text-white btn-sm rounded-2 d-flex align-items-center justify-content-center" 
+                      style="width: 32px; height: 32px;" title="Partager">
+                <i class="bi bi-share-fill"></i>
+              </button>
+              <button class="btn bg-custom-blue text-white btn-sm rounded-2 d-flex align-items-center justify-content-center" 
+                      style="width: 32px; height: 32px;" title="Modifier">
+                <i class="bi bi-pencil-fill"></i>
+              </button>
+              <button class="btn bg-custom-blue text-white btn-sm rounded-2 d-flex align-items-center justify-content-center" 
+                      style="width: 32px; height: 32px;" title="Paramètres">
+                <i class="bi bi-gear-fill"></i>
+              </button>
+            </div>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
 
-</table>
-
-<div class="d-flex justify-content-between align-items-center">
-  <select class="form-select w-auto">
-    <option>10 Résultats par page</option>
-    <option>20 Résultats par page</option>
-  </select>
-  <nav>
-    <ul class="pagination mb-0">
-      <li class="page-item disabled"><a class="page-link">1/2</a></li>
-    </ul>
-  </nav>
+  <!-- Pagination -->
+  <div class="d-flex justify-content-between align-items-center p-4 bg-white border-top">
+    <!-- Select nombre de résultats -->
+    <select 
+      class="form-select border-1 rounded-2" 
+      style="width: auto; min-width: 180px;"
+      [value]="itemsPerPage()"
+      (change)="onItemsPerPageChange($event)">
+      <option value="5">5 Résultats par page</option>
+      <option value="10">10 Résultats par page</option>
+      <option value="20">20 Résultats par page</option>
+    </select>
+    
+    <!-- Pagination -->
+    <div class="d-flex align-items-center gap-3">
+        @if (canGoPrevious()) {
+            <button 
+              class="btn btn-sm  d-flex align-items-center justify-content-center" 
+              style="width: 36px;"
+              (click)="onPreviousPage()"
+              title="Page précédente">
+              <i class="bi bi-chevron-left"></i>
+            </button>
+        }
+      
+      <span class="fw-semibold">{{ paginationText() }}</span>
+      
+      @if (canGoNext()) {
+          <button 
+            class="btn btn-sm rounded-2 d-flex align-items-center justify-content-center" 
+            style="width: 36px"
+            (click)="onNextPage()"
+            title="Page suivante">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+      }
+      @else {
+        <div style="width: 36px;">
+        </div>
+      }
+    </div>
+  </div>
 </div>

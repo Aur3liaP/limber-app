@@ -1,21 +1,70 @@
-<div class="d-flex align-items-center mb-3">
-  <ul class="nav d-flex gap-2">
-    <li class="">
-      <a class="">Campagnes</a>
-    </li>
-    <li class="">
-      <a class="">Mots-clés</a>
-    </li>
-  </ul>
+<div class="container-fluid px-4 py-3">
+  <!-- Header -->
+  <div class="d-flex align-items-center justify-content-between mb-4">
+    <!-- Navigation tabs à gauche -->
+    <div class="d-flex align-items-center">
+      <ul class="nav me-4">
+        <li class="nav-item">
+          <a class="nav-link active px-0 me-4 fw-bold text-dark text-decoration-none border-bottom border-3 border-blue-custom pb-2" 
+             href="#">
+            Campagnes
+          </a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link px-0 me-4 text-muted text-decoration-none pb-2" href="#">
+            Mots-clés
+          </a>
+        </li>
+      </ul>
+      
+      <!-- Bouton Nouvelle campagne -->
+      <button class="btn bg-custom-red text-white px-3 py-2 fw-semibold rounded-2">
+        Nouvelle campagne
+      </button>
+    </div>
 
-  <button class="btn btn-danger bg-custom-red text-white ms-3">Nouvelle campagne</button>
-
-  <div class="ms-auto d-flex">
-    <select class="form-select me-2">
-      <option>Date de création, desc.</option>
-    </select>
-    <input type="search" class="form-control" placeholder="Rechercher...">
+    <!-- Contrôles à droite -->
+    <div class="d-flex align-items-center gap-3">
+      <!-- Select de tri -->
+      <select 
+        class="form-select border-1 rounded-2" 
+        [(ngModel)]="sortKey" 
+        (change)="onSort()"
+        style="min-width: 200px;">
+        <option value="dateCreation_desc">Date de création, desc.</option>
+        <option value="dateCreation_asc">Date de création, asc.</option>
+        <option value="nom_asc">Nom, asc.</option>
+        <option value="nom_desc">Nom, desc.</option>
+      </select>
+      
+      <!-- Barre de recherche -->
+      <div class="position-relative">
+        <input 
+          type="search" 
+          class="form-control border-1 rounded-2 pe-5" 
+          placeholder="Recherche..."
+          [(ngModel)]="searchTerm"
+          (input)="onSearch()"
+          style="min-width: 250px;">
+        <i class="bi bi-search position-absolute top-50 end-0 translate-middle-y me-3 text-muted"></i>
+      </div>
+    </div>
   </div>
-</div>
 
-<app-campagne-table [campagnes]="campagnes"></app-campagne-table>
+  <!-- Tableau des campagnes -->
+  <app-campagne-table 
+    [campagnes]="paginatedCampagnes"
+    [currentPage]="currentPage"
+    [itemsPerPage]="itemsPerPage"
+    [totalItems]="filteredCampagnes.length"
+    [totalPages]="totalPages"
+    [canGoPrevious]="canGoPrevious()"
+    [canGoNext]="canGoNext()"
+    [paginationText]="getPaginationText()"
+    (pageChange)="onPageChange($event)"
+    (itemsPerPageChange)="onItemsPerPageChange($event)"
+    (previousPage)="goToPrevious()"
+    (nextPage)="goToNext()">
+  </app-campagne-table>
+</div>

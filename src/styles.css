@@ -45,9 +45,21 @@
   cursor: pointer;
 }
 
+.border-blue-custom{
+  border-color: var(--blue-custom);
+}
+
 
 body {
   font-family: 'AvenirNextPro', sans-serif;
   color: #4F4F4F;
 ;
 }
+
+.btn,
+.form-control,
+.form-select,
+img {
+  transition: all 0.2s ease;
+}
+
