@@ -6,4 +6,5 @@ export interface Campagne {
   clics: number;
   contacts: number;
   avatar?: string;
+  dateCreation: string;
 }

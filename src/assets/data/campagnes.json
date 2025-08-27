@@ -6,7 +6,8 @@
     "partages": { "total": 10, "attente": 5 },
     "clics": 11,
     "contacts": 55,
-    "avatar": "assets/avatar1.png"
+    "avatar": "assets/avatars/avatar1.png",
+    "dateCreation": "2025-01-15T10:00:00Z"
   },
   {
     "id": 2,
@@ -15,7 +16,8 @@
     "partages": { "total": 9, "attente": 4 },
     "clics": 1123,
     "contacts": 37,
-    "avatar": "assets/avatar2.png"
+    "avatar": "assets/avatars/avatar2.png",
+    "dateCreation": "2025-02-20T11:30:00Z"
   },
   {
     "id": 3,
@@ -23,7 +25,8 @@
     "tags": ["Digital", "Webinar", "Limber"],
     "partages": { "total": 6, "attente": 5 },
     "clics": 12,
-    "contacts": 35
+    "contacts": 35,
+    "dateCreation": "2025-03-01T09:00:00Z"
   },
   {
     "id": 4,
@@ -31,7 +34,8 @@
     "tags": ["Digital", "Webinar", "Limber"],
     "partages": { "total": 4, "attente": 5 },
     "clics": 15,
-    "contacts": 34
+    "contacts": 34,
+    "dateCreation": "2025-03-10T14:00:00Z"
   },
   {
     "id": 5,
@@ -40,7 +44,8 @@
     "partages": { "total": 1, "attente": 6 },
     "clics": 21,
     "contacts": 55,
-    "avatar": "assets/avatar3.png"
+    "avatar": "assets/avatars/avatar3.png",
+    "dateCreation": "2025-04-05T16:00:00Z"
   },
   {
     "id": 6,
@@ -48,7 +53,8 @@
     "tags": ["Social", "Marketing"],
     "partages": { "total": 8, "attente": 2 },
     "clics": 150,
-    "contacts": 60
+    "contacts": 60,
+    "dateCreation": "2025-04-22T08:00:00Z"
   },
   {
     "id": 7,
@@ -57,7 +63,8 @@
     "partages": { "total": 12, "attente": 3 },
     "clics": 320,
     "contacts": 72,
-    "avatar": "assets/avatar2.png"
+    "avatar": "assets/avatars/avatar2.png",
+    "dateCreation": "2025-05-01T10:00:00Z"
   },
   {
     "id": 8,
@@ -65,7 +72,8 @@
     "tags": ["Produit", "Digital"],
     "partages": { "total": 15, "attente": 4 },
     "clics": 450,
-    "contacts": 120
+    "contacts": 120,
+    "dateCreation": "2025-05-15T13:00:00Z"
   },
   {
     "id": 9,
@@ -74,7 +82,8 @@
     "partages": { "total": 5, "attente": 1 },
     "clics": 85,
     "contacts": 40,
-    "avatar": "assets/avatar1.png"
+    "avatar": "assets/avatars/avatar1.png",
+    "dateCreation": "2025-06-01T09:00:00Z"
   },
   {
     "id": 10,
@@ -82,7 +91,8 @@
     "tags": ["Emailing", "Digital"],
     "partages": { "total": 7, "attente": 2 },
     "clics": 210,
-    "contacts": 95
+    "contacts": 95,
+    "dateCreation": "2025-06-10T11:00:00Z"
   },
   {
     "id": 11,
@@ -91,7 +101,8 @@
     "partages": { "total": 3, "attente": 1 },
     "clics": 33,
     "contacts": 15,
-    "avatar": "assets/avatar3.png"
+    "avatar": "assets/avatars/avatar3.png",
+    "dateCreation": "2025-07-01T14:00:00Z"
   },
   {
     "id": 12,
@@ -99,16 +110,18 @@
     "tags": ["Webinar", "Formation"],
     "partages": { "total": 6, "attente": 2 },
     "clics": 98,
-    "contacts": 42
+    "contacts": 42,
+    "dateCreation": "2025-07-15T16:00:00Z"
   },
   {
     "id": 13,
-    "nom": "CFonctionnalité 13",
+    "nom": "Fonctionnalité 13",
     "tags": ["Promo", "Digital"],
     "partages": { "total": 20, "attente": 5 },
     "clics": 540,
     "contacts": 200,
-    "avatar": "assets/avatar2.png"
+    "avatar": "assets/avatars/avatar2.png",
+    "dateCreation": "2025-08-01T08:00:00Z"
   },
   {
     "id": 14,
@@ -117,7 +130,8 @@
     "partages": { "total": 9, "attente": 3 },
     "clics": 125,
     "contacts": 50,
-    "avatar": "assets/avatar1.png"
+    "avatar": "assets/avatars/avatar1.png",
+    "dateCreation": "2025-08-10T09:30:00Z"
   },
   {
     "id": 15,
@@ -125,7 +139,8 @@
     "tags": ["Webinar", "Formation", "Digital"],
     "partages": { "total": 11, "attente": 4 },
     "clics": 300,
-    "contacts": 110
+    "contacts": 110,
+    "dateCreation": "2025-09-01T10:00:00Z"
   },
   {
     "id": 16,
@@ -133,7 +148,8 @@
     "tags": ["Emailing", "B2B"],
     "partages": { "total": 8, "attente": 2 },
     "clics": 220,
-    "contacts": 90
+    "contacts": 90,
+    "dateCreation": "2025-09-15T11:00:00Z"
   },
   {
     "id": 17,
@@ -141,7 +157,8 @@
     "tags": ["Limber", "Webinar"],
     "partages": { "total": 10, "attente": 5 },
     "clics": 130,
-    "contacts": 60
+    "contacts": 60,
+    "dateCreation": "2025-10-01T12:00:00Z"
   },
   {
     "id": 18,
@@ -150,7 +167,8 @@
     "partages": { "total": 4, "attente": 2 },
     "clics": 75,
     "contacts": 28,
-    "avatar": "assets/avatar3.png"
+    "avatar": "assets/avatars/avatar3.png",
+    "dateCreation": "2025-10-10T13:00:00Z"
   },
   {
     "id": 19,
@@ -159,7 +177,8 @@
     "partages": { "total": 13, "attente": 6 },
     "clics": 410,
     "contacts": 155,
-    "avatar": "assets/avatar1.png"
+    "avatar": "assets/avatars/avatar1.png",
+    "dateCreation": "2025-11-01T14:00:00Z"
   },
   {
     "id": 20,
@@ -168,6 +187,7 @@
     "partages": { "total": 7, "attente": 2 },
     "clics": 95,
     "contacts": 45,
-    "avatar": "assets/avatar2.png"
+    "avatar": "assets/avatars/avatar2.png",
+    "dateCreation": "2025-11-15T15:00:00Z"
   }
 ]

@@ -7,7 +7,7 @@ import { Campagne } from '../models/campagne.model';
   providedIn: 'root'
 })
 export class CampagnesService {
-  private url = 'assets/lib/campagnes.json';
+  private url = 'assets/data/campagnes.json';
 
   constructor(private http: HttpClient) {}
 
