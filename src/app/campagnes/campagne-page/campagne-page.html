@@ -28,7 +28,7 @@
     <div class="d-flex align-items-center gap-3">
       <!-- Select de tri -->
       <select 
-        class="form-select border-1 rounded-2" 
+        class="form-select border-1 rounded-2 text-muted" 
         [(ngModel)]="sortKey" 
         (change)="onSort()"
         style="min-width: 200px;">
@@ -42,7 +42,7 @@
       <div class="position-relative">
         <input 
           type="search" 
-          class="form-control border-1 rounded-2 pe-5" 
+          class="form-control border-1 rounded-2 pe-5 text-muted" 
           placeholder="Recherche..."
           [(ngModel)]="searchTerm"
           (input)="onSearch()"

@@ -1,5 +1,3 @@
-/* CSS minimal - utilisation maximale de Bootstrap */
-
 /* Effets hover pour les boutons d'actions */
 .btn.bg-custom-blue:hover {
   background-color: var(--blue-custom);
@@ -11,12 +9,6 @@
 /* Effet hover sur les avatars */
 .rounded-circle:hover {
   transform: scale(1.05);
-}
-
-/* Amélioration du focus sur la sélection de pagination */
-.form-select:focus {
-  border-color: var(--red-custom);
-  box-shadow: 0 0 0 0.2rem rgba(217, 94, 84, 0.15);
 }
 
 /* Animation d'apparition des lignes */

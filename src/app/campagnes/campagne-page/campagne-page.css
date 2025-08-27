@@ -1,0 +1,7 @@
+/* Effets hover pour le bouton d'ajout */
+.btn.bg-custom-red:hover {
+  background-color: var(--red-custom);
+  opacity: 0.9;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(42, 122, 147, 0.3);
+}
