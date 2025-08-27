@@ -46,7 +46,7 @@
 }
 
 .border-blue-custom{
-  border-color: var(--blue-custom);
+  border-color: var(--blue-custom) !important;
 }
 
 

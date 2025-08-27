@@ -2,12 +2,12 @@
   <table class="table table-hover align-middle mb-0">
     <thead class="bg-light">
       <tr>
-        <th scope="col" class="fw-semibold text-muted text-uppercase small py-4 ps-4">Nom</th>
-        <th scope="col" class="fw-semibold text-muted text-uppercase small py-4 text-center" ></th>
-        <th scope="col" class="fw-semibold text-muted text-uppercase small py-4 text-center" style="width: 120px;">Partages</th>
-        <th scope="col" class="fw-semibold text-muted text-uppercase small py-4 text-center" style="width: 150px;">Clics</th>
-        <th scope="col" class="fw-semibold text-muted text-uppercase small py-4 text-center" style="width: 150px;">Contacts</th>
-        <th scope="col" class="fw-semibold text-muted text-uppercase small py-4 text-end pe-4" style="width: 150px;"></th>
+        <th scope="col" class="fs-5 text-muted py-4 ps-4">Nom</th>
+        <th scope="col" class="fs-5 text-muted py-4 text-center" ></th>
+        <th scope="col" class="fs-5 text-muted py-4 text-center" style="width: 120px;">Partages</th>
+        <th scope="col" class="fs-5 text-muted py-4 text-center" style="width: 150px;">Clics</th>
+        <th scope="col" class="fs-5 text-muted py-4 text-center" style="width: 150px;">Contacts</th>
+        <th scope="col" class="fs-5 text-muted py-4 text-end pe-4" style="width: 150px;"></th>
       </tr>
     </thead>
     <tbody>
@@ -15,10 +15,10 @@
         <tr class="border-bottom border-light" style="--i: {{ i }}">
         <!-- Colonne titre & tags -->
           <td class="py-4 ps-4">
-            <div class="fw-bold mb-2 fs-6">{{ campagne.nom }}</div>
+            <div class="fw-bold mb-2 fs-5">{{ campagne.nom }}</div>
             <div class="d-flex gap-2">
               @for (tag of campagne.tags; track tag) {
-                <span class="badge bg-custom-red text-white rounded-pill px-3 py-1 small fw-semibold">{{ tag }}</span>
+                <span class="badge bg-custom-red text-white rounded-3 px-3 py-2">{{ tag }}</span>
               }
             </div>
           </td>
@@ -37,18 +37,18 @@
           
           <!-- Colonne Partages -->
           <td class="text-center py-4">
-            <div class="fw-bold mb-1 fs-5">{{ campagne.partages.total }}</div>
+            <div class="fw-bold mb-1">{{ campagne.partages.total }}</div>
             <small class="text-muted">({{ campagne.partages.attente }} en attente)</small>
           </td>
           
           <!-- Colonne clics -->
           <td class="text-center py-4">
-            <div class="fw-bold fs-5">{{ campagne.clics }}</div>
+            <div class="fw-bold">{{ campagne.clics }}</div>
           </td>
           
           <!-- Colonne Contacts -->
           <td class="text-center py-4">
-            <div class="fw-bold fs-5">{{ campagne.contacts }}</div>
+            <div class="fw-bold">{{ campagne.contacts }}</div>
           </td>
           
           <!-- Colonne boutons actions -->
