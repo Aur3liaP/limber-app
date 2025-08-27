@@ -2,15 +2,36 @@
   <div class="mb-4 mx-auto">
     <img src="assets/logo.png" alt="Logo" class="img-fluid" style="width: 114px;">
   </div>
-  <nav class="nav flex-column">
-    <a class="nav-link text-dark" routerLink="/accueil">Accueil</a>
-    <a class="nav-link text-dark" routerLink="/murs">Murs</a>
-    <a class="pe-auto nav-link fw-bold text-custom-blue active bg-blue rounded-pill" routerLink="/campagnes">
-      Campagnes
-    </a>
-    <a class="nav-link text-dark" routerLink="/calendrier">Calendrier</a>
-    <a class="nav-link text-dark" routerLink="/scenarios">Scénarios</a>
-    <a class="nav-link text-dark" routerLink="/conversion">Conversion</a>
-    <a class="nav-link text-dark" routerLink="/analytics">Analytics</a>
+  <nav class="nav flex-column gap-2">
+    <div class="d-flex gap-1 align-items-center  px-3"> 
+      <img alt="logo accueil" src="assets/icons/accueil.svg"/>
+      <a class="nav-link text-sidebar" routerLink="/accueil">Accueil</a>
+    </div>
+    <div class="d-flex gap-1 align-items-center  px-3"> 
+      <img alt="logo murs" src="assets/icons/murs.svg"/>
+      <a class="nav-link text-sidebar" routerLink="/murs">Murs</a>
+    </div>
+    <div class="d-flex gap-1 align-items-center bg-blue rounded-pill px-3"> 
+      <img alt="logo campagnes" src="assets/icons/campagnes.svg"  style="margin-inline: -3px;"/>
+      <a class="nav-link fw-bold text-custom-blue active " routerLink="/campagnes">
+        Campagnes
+      </a>
+    </div>
+    <div class="d-flex gap-1 align-items-center  px-3">
+      <img alt="logo calendrier" src="assets/icons/calendrier.svg"/>
+      <a class="nav-link text-sidebar" routerLink="/calendrier">Calendrier</a>
+    </div>
+    <div class="d-flex gap-1 align-items-center  px-3"> 
+      <img alt="logo scenarios" src="assets/icons/scenarios.svg" style="margin-inline: -6px;"/>
+      <a class="nav-link text-sidebar" routerLink="/scenarios">Scénarios</a>
+    </div>
+    <div class="d-flex gap-1 align-items-center px-3"> 
+      <img alt="logo conversion" src="assets/icons/conversion.svg"/>
+      <a class="nav-link text-sidebar" routerLink="/conversion">Conversion</a>
+    </div>
+    <div class="d-flex gap-1 align-items-center px-3"> 
+      <img alt="logo analytics" src="assets/icons/analytics.svg"/>
+      <a class="nav-link text-sidebar" routerLink="/analytics">Analytics</a>
+    </div>
   </nav>
 </div>
