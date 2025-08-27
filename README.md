@@ -1,59 +1,128 @@
-# LimberApp
+# 📊 Campagnes Dashboard
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.0.4.
+Un mini-dashboard Angular affichant la liste des **campagnes marketing**, avec un layout sidebar + header inspiré du Figma.  
+Le projet utilise **Angular 19**, **Bootstrap 5**, et une police personnalisée (Avenir Next Pro).  
 
-## Development server
+---
 
-To start a local development server, run:
+## 🚀 Installation & lancement
 
+### 1. Cloner le projet
+```bash
+git clone https://github.com/Aur3liaP/limber-app
+cd limber-app
+```
+
+### 2. Installer les dépendances
+```bash
+npm install
+```
+
+### 3. Lancer l’application
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Par défaut, l’app sera accessible ici 👉 [http://localhost:4200](http://localhost:4200)
 
-## Code scaffolding
+---
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 📂 Structure du projet
 
-```bash
-ng generate component component-name
+```
+src/
+├── app/
+│   ├── models/
+│   │   └── campagne.model.ts        # Interface TypeScript pour les campagnes
+│   ├── services/
+│   │   └── campagnes.service.ts     # Service pour charger les données JSON
+│   ├── layout/
+│   │   ├── header/                  # Composant header (titre, user, notifications)
+│   │   └── sidebar/                 # Composant sidebar
+│   ├── campagnes/
+│   │   ├── campagne-page/           # Page principale (parent)
+│   │   └── campagne-table/          # Tableau des campagnes (enfant)
+│   └── app.component.ts
+│
+├── assets/
+│   ├── fonts/                       # Police personnalisée (AvenirNextPro.otf)
+│   └── data/            
+│       └── campagnes.json           # Données simulées
+│
+├── styles.css                       # Variables de couleurs + font + overrides bootstrap
+└── index.html
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+---
 
-```bash
-ng generate --help
+## 🎨 UI & styles
+
+- **Framework CSS** : [Bootstrap 5](https://getbootstrap.com/) (installé via npm et importé dans `styles.css`)  
+- **Icônes** : [Bootstrap Icons](https://icons.getbootstrap.com/) (installé via npm et importé dans `styles.css`) 
+- **Couleurs custom** :
+  - Rouge principal : `#d95e54`
+  - Bleu principal : `#2a7a93`
+  - Fond clair layout : `#f9f5f1`
+  - Bleu clair : `#EEF4F6`
+  - Gris de la sidebar : `#91919C`
+
+Déclarées dans `:root` de `styles.css` :
+
+```css
+:root {
+  --red-custom: #d95e54;
+  --blue-custom: #2a7a93;
+  --bg-layout: #f9f5f1;
+  --bg-blue: #EEF4F6;
+  --grey-sidebar: #91919C;
+}
 ```
 
-## Building
+- **Police** : `AvenirNextPro` (OTF importée depuis `/assets/fonts/` via `@font-face`).  
 
-To build the project run:
+---
 
-```bash
-ng build
+## 📡 Données
+
+Les campagnes sont chargées depuis `assets/data/campagnes.json` via `HttpClient`.  
+Le modèle est défini ainsi :
+
+```ts
+export interface Campagne {
+  id: number;
+  nom: string;
+  tags: string[];
+  partages: { total: number; attente: number };
+  clics: number;
+  contacts: number;
+  avatar?: string;
+  dateCreation: string;
+}
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+---
 
-## Running unit tests
+## ⚡ Fonctionnalités
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+- Layout complet avec **sidebar + header**.  
+- Onglets **Campagnes / Mots-clés** avec soulignement et séparateur.  
+- **Tableau animé** : apparition des lignes avec `fadeInUp`.  
+- Bouton **Nouvelle campagne** avec couleur personnalisée.  
+- Données mockées dans `assets/data/campagnes.json`.
+- Fonctions de tri et de recherche.
+- Fonction de pagination.
 
-```bash
-ng test
-```
+---
 
-## Running end-to-end tests
+## 🛠️ Améliorations possibles
 
-For end-to-end (e2e) testing, run:
+- Intégrer une API backend réelle avec CRUD complet.  
+- Système de routing pour gérer plusieurs pages (`/accueil`, `/murs`) et onglets (`/campagnes`, `/mots-cles`).  
+- Ajout de tests e2e et unitaires avec **Cypress** et/ou **Jest/Jasmine**.  
 
-```bash
-ng e2e
-```
+---
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+## 👩‍💻 Auteur
 
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Développé par **Aurélia PIC**  
+📍 Projet réalisé dans le cadre d’un exercice Angular / Bootstrap pour l'entreprise Limber.
